@@ -1,0 +1,18 @@
+{
+  "name": "Sleigh Sounds",
+  "short_name": "Sleigh Sounds",
+  "description": "A Christmas Eve sounds game: listen for rhymes, beats and sounds, and send the right present down the chimney.",
+  "id": "./",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0b1e4a",
+  "theme_color": "#0b1e4a",
+  "categories": ["education", "games", "kids"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
