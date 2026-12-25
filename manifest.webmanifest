@@ -2,7 +2,6 @@
   "name": "Sleigh Sounds",
   "short_name": "Sleigh Sounds",
   "description": "A Christmas Eve sounds game: listen for rhymes, beats and sounds, and send the right present down the chimney.",
-  "id": "./",
   "start_url": "index.html",
   "scope": "./",
   "display": "standalone",
