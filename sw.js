@@ -9,7 +9,7 @@
      big file is only stored once.
    - Nothing else is fetched from other sites, so there's nothing else to handle.
    Bump CACHE when the APP_SHELL list changes. */
-const CACHE = 'ss-app-v1';
+const CACHE = 'ss-app-v2';
 const APP_SHELL = [
   './index.html',
   './manifest.webmanifest',
